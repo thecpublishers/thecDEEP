@@ -15,7 +15,7 @@ import { featuredBooks } from '../content/books';
 import { faqs } from '../content/faqs';
 import { services } from '../content/services';
 import { site, trustStatements } from '../content/site';
-import { team } from '../content/team';
+import { mission, team } from '../content/team';
 import { blogPosts } from '../lib/blog';
 import { usePageMeta } from '../lib/seo';
 
@@ -181,6 +181,33 @@ export function HomePage() {
               Discover Our Story
             </ButtonLink>
           </div>
+        </div>
+      </section>
+
+      <section className="section mission-section" aria-labelledby="home-mission-heading">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Our purpose"
+            title="The ideas that move us forward."
+            intro="Our mission defines the work we do today. Our vision sets the ambition we are working towards."
+            id="home-mission-heading"
+          />
+          <div className="mission-grid">
+            <article className="mission-card">
+              <span className="mission-card__label">Our mission</span>
+              <h3>{mission.statement}</h3>
+              <p>{mission.supporting}</p>
+            </article>
+            <article className="mission-card mission-card--dark">
+              <span className="mission-card__label">Our vision</span>
+              <h3>{mission.vision}</h3>
+              <p>{mission.ethos}</p>
+            </article>
+          </div>
+          <p className="section-footnote">
+            Our work is guided by Growth Mindset, SMARD (Smart &amp; Hard Work), Result Orientation,
+            Excellence, and Righteousness.
+          </p>
         </div>
       </section>
 
