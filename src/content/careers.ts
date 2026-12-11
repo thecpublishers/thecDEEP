@@ -1,3 +1,5 @@
+import { companyValues, mission } from './team';
+
 export type Job = {
   id: string;
   title: string;
@@ -10,33 +12,11 @@ export type Job = {
 };
 
 export const careers = {
-  vision:
-    'To become a leading voice in Africa’s publishing landscape, capturing 15% market share by 2030.',
-  mission: 'To empower African ideas, one book at a time.',
+  vision: mission.vision,
+  mission: mission.statement,
   introduction:
     'Be part of a dynamic team transforming African literature and ideas. We are building a publishing house in Keffi where careful craft, honest work, and ambitious thinking belong together.',
-  values: [
-    {
-      title: 'Result Oriented',
-      text: 'We define the outcome, take ownership, and follow the work through to completion.',
-    },
-    {
-      title: 'Righteousness',
-      text: 'We act with integrity and treat authors, colleagues, and partners fairly.',
-    },
-    {
-      title: 'Continuous Learning',
-      text: 'We stay curious and keep improving our craft, tools, and understanding of publishing.',
-    },
-    {
-      title: 'Honesty',
-      text: 'We communicate plainly, acknowledge what we do not know, and keep our commitments.',
-    },
-    {
-      title: 'Hard & Smart Work',
-      text: 'We bring both effort and judgement to the problems worth solving.',
-    },
-  ],
+  values: companyValues,
 } as const;
 
 export const jobs: Job[] = [
