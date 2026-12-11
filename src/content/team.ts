@@ -33,17 +33,6 @@ export const team: TeamMember[] = [
     imagePlaceholder: false,
   },
   {
-    id: 'aardhan-abdull',
-    name: 'Abdur-rahaman Abdullah',
-    role: 'Project Manager',
-    image: '/images/team/aardhan-abdull.jpg',
-    imageAlt: 'Photograph of Abdur-rahaman Abdullah, Project Manager at Thec Writers & Publishers.',
-    summary:
-      'Coordinates publishing projects, production schedules, and communication across each stage.',
-    initials: 'AA',
-    imagePlaceholder: false,
-  },
-  {
     id: 'dominion-effiong-ubong',
     name: 'Dominion Effiong Ubong',
     role: 'Team Member',
@@ -77,38 +66,33 @@ export const team: TeamMember[] = [
 
 export const companyValues = [
   {
-    title: 'Righteousness',
-    text: 'We aim to act with integrity, fairness, and respect in every author relationship.',
+    title: 'Growth Mindset',
+    text: 'We stay open to learning, feedback, new ideas, and better ways of serving authors and readers.',
   },
   {
-    title: 'Smart Work',
-    text: 'We look for thoughtful, efficient ways to move a manuscript forward without cutting corners.',
+    title: 'SMARD (Smart & Hard Work)',
+    text: 'We combine thoughtful decisions with consistent effort, discipline, and a strong work ethic.',
   },
   {
-    title: 'Hard Work',
-    text: 'Publishing rewards persistence. We bring discipline and care to the unglamorous parts of the work.',
+    title: 'Result Orientation',
+    text: 'We focus on meaningful outcomes, clear goals, and work that creates measurable value.',
   },
   {
     title: 'Excellence',
-    text: 'We hold the finished book to a professional standard and pay attention to the details readers notice.',
+    text: 'We pursue high professional standards and give careful attention to every stage of the publishing process.',
   },
   {
-    title: 'Continuous Learning',
-    text: 'We keep learning about craft, technology, and the changing publishing landscape.',
-  },
-  {
-    title: 'Results Orientation',
-    text: 'We define what a successful project looks like with each author and work deliberately toward it.',
+    title: 'Righteousness',
+    text: 'We act with integrity, fairness, honesty, and respect in our decisions and relationships.',
   },
 ] as const;
 
 export const mission = {
-  statement:
-    'To develop, produce, and promote African ideas through books that are crafted with care and shared with confidence.',
+  statement: 'To Empower the African Ideas',
   supporting:
-    'Thec Writers & Publishers exists to help authors move from an idea or manuscript to a finished, professionally presented book — with clear guidance, editorial attention, and respect for the author’s voice.',
+    'We are committed to helping African ideas find expression, reach readers, and make a meaningful contribution through publishing.',
   vision:
-    'To be a trusted publishing partner for African writers, thinkers, and institutions — recognised for the quality of its books and the care of its author experience.',
+    'Our vision is to become a leading voice in Africa’s publishing landscape, capturing 15% market share by 2030.',
   ethos:
-    'We believe African stories and ideas deserve thoughtful publishing. Our work is built around the author’s purpose, not a template.',
+    'This vision guides our ambition to grow our reach, strengthen the quality of our publishing work, and serve authors and readers across the continent.',
 } as const;
